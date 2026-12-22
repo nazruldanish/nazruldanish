@@ -30,8 +30,8 @@
   <img src="https://github-readme-stats.vercel.app/api?username=nazruldanish&show_icons=true&hide_rank=true&hide_border=true&bg_color=00000000&title_color=1f2328&text_color=424a53&icon_color=1f2328" alt="GitHub stats">
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=nazruldanish&layout=compact&langs_count=6&hide=batchfile,shell&hide_border=true&bg_color=00000000&title_color=f0f6fc&text_color=c9d1d9&icon_color=c9d1d9">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nazruldanish&layout=compact&langs_count=6&hide=batchfile,shell&hide_border=true&bg_color=00000000&title_color=1f2328&text_color=424a53&icon_color=1f2328" alt="Most used languages">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=nazruldanish&layout=compact&langs_count=6&hide=batchfile%2Cshell&hide_border=true&bg_color=00000000&title_color=f0f6fc&text_color=c9d1d9&icon_color=c9d1d9">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nazruldanish&layout=compact&langs_count=6&hide=batchfile%2Cshell&hide_border=true&bg_color=00000000&title_color=1f2328&text_color=424a53&icon_color=1f2328" alt="Most used languages">
 </picture>
 
 ---
