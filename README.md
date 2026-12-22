@@ -1,8 +1,8 @@
 # Hello, I'm Nazrul Danish
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1500&width=560&height=30&lines=Intelligent+Systems+Engineering+student+%40+UiTM;Exploring+explainable+machine+learning;Building+LLM+%2F+RAG+applications;Open+to+AI+%2F+ML+internships+(Mar-Jun+2027)&color=9198A1">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1500&width=560&height=30&lines=Intelligent+Systems+Engineering+student+%40+UiTM;Exploring+explainable+machine+learning;Building+LLM+%2F+RAG+applications;Open+to+AI+%2F+ML+internships+(Mar-Jun+2027)&color=59636E" alt="Intelligent Systems Engineering student at UiTM. Exploring explainable machine learning. Building LLM / RAG applications. Open to AI / ML internships (Mar-Jun 2027).">
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1500&width=560&height=30&lines=Intelligent+Systems+Engineering+student+%40+UiTM;Exploring+explainable+machine+learning;Building+LLM+%2F+RAG+applications;Open+to+AI+%2F+ML+internships+(Mar-Jun+2027)&color=A371F7">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1500&width=560&height=30&lines=Intelligent+Systems+Engineering+student+%40+UiTM;Exploring+explainable+machine+learning;Building+LLM+%2F+RAG+applications;Open+to+AI+%2F+ML+internships+(Mar-Jun+2027)&color=8250DF" alt="Intelligent Systems Engineering student at UiTM. Exploring explainable machine learning. Building LLM / RAG applications. Open to AI / ML internships (Mar-Jun 2027).">
 </picture>
 
 ### About Me
@@ -26,17 +26,19 @@
 ### GitHub Stats
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=nazruldanish&show_icons=true&hide_rank=true&hide_border=true&bg_color=00000000&title_color=f0f6fc&text_color=c9d1d9&icon_color=c9d1d9">
-  <img src="https://github-readme-stats.vercel.app/api?username=nazruldanish&show_icons=true&hide_rank=true&hide_border=true&bg_color=00000000&title_color=1f2328&text_color=424a53&icon_color=1f2328" alt="GitHub stats">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=nazruldanish&show_icons=true&hide_rank=true&hide_border=true&hide_title=true&bg_color=00000000&title_color=f0f6fc&text_color=c9d1d9&icon_color=c9d1d9">
+  <img src="https://github-readme-stats.vercel.app/api?username=nazruldanish&show_icons=true&hide_rank=true&hide_border=true&hide_title=true&bg_color=00000000&title_color=1f2328&text_color=424a53&icon_color=1f2328" alt="GitHub stats" height="165" align="top">
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=nazruldanish&layout=compact&langs_count=6&hide=batchfile%2Cshell&hide_border=true&bg_color=00000000&title_color=f0f6fc&text_color=c9d1d9&icon_color=c9d1d9">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nazruldanish&layout=compact&langs_count=6&hide=batchfile%2Cshell&hide_border=true&bg_color=00000000&title_color=1f2328&text_color=424a53&icon_color=1f2328" alt="Most used languages">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=nazruldanish&layout=compact&langs_count=6&hide=batchfile%2Cshell&hide_border=true&hide_title=true&bg_color=00000000&title_color=f0f6fc&text_color=c9d1d9&icon_color=c9d1d9">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nazruldanish&layout=compact&langs_count=6&hide=batchfile%2Cshell&hide_border=true&hide_title=true&bg_color=00000000&title_color=1f2328&text_color=424a53&icon_color=1f2328" alt="Most used languages" height="140" align="top">
 </picture>
 
 ---
 
 ### Social
 
+<p align="center">
 <a href="https://www.linkedin.com/in/nazruldanish/"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" height="40"></a>&nbsp;
 <a href="mailto:2025198327@student.uitm.edu.my"><img src="https://skillicons.dev/icons?i=gmail" alt="Email" height="40"></a>
+</p>
