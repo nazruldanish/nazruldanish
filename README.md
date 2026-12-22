@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hello, I'm Nazrul Danish
 
-<!--
-**nazruldanish/nazruldanish** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### About Me
 
-Here are some ideas to get you started:
+- A student curious about how machines learn and make decisions
+- I enjoy working with data and building projects that turn ideas into something useful
+- This space is where I share what I've built while learning AI and machine learning
+- Always keen to learn something new and open to opportunities to grow in this field
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tech Stack
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="tech-stack-dark.svg">
+  <img src="tech-stack-light.svg" alt="Languages: Python, JavaScript, SQL. Machine Learning: scikit-learn, XGBoost, pandas. Web Development: FastAPI, React, Node.js. Databases: MySQL, MongoDB. Tools: Git, VS Code, Power BI, Tableau." width="100%">
+</picture>
+
+### Social
+
+<a href="https://www.linkedin.com/in/nazruldanish/"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" height="40"></a>&nbsp;
