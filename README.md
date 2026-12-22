@@ -7,7 +7,7 @@
 
 ### About Me
 
-- A student curious about how machines learn and make decisions
+- I always curious about how machines learn and make decisions
 - I enjoy working with data and building projects that turn ideas into something useful
 - This space is where I share what I've built while learning AI and machine learning
 - Always keen to learn something new and open to opportunities to grow in this field
